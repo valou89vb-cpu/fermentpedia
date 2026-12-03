@@ -5,7 +5,7 @@ tags:
   - fermentation-lactique
   - microbiologie
 date: 2026-12-03
-draft: true
+draft: false
 ---
 
 # La Fermentation lactique
